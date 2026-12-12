@@ -1,0 +1,8 @@
+{
+  "installCommand": "npm install --no-audit --no-fund",
+  "buildCommand": "npx vite build",
+  "outputDirectory": "dist/client",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
